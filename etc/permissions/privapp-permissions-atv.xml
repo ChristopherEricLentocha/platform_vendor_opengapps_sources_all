@@ -127,13 +127,16 @@
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.tungsten.setupwraith">
+        <permission name="android.permission.ACCESS_DRM_CERTIFICATES" />
         <permission name="android.permission.BACKUP" />
         <permission name="android.permission.BIND_TV_REMOTE_SERVICE" />
         <permission name="android.permission.BIND_WALLPAPER" />
+        <permission name="android.permission.BLUETOOTH_PRIVILEGED" />
         <permission name="android.permission.CHANGE_COMPONENT_ENABLED_STATE" />
         <permission name="android.permission.CHANGE_CONFIGURATION" />
         <permission name="android.permission.CONNECTIVITY_INTERNAL" />
         <permission name="android.permission.GET_ACCOUNTS_PRIVILEGED" />
+        <permission name="android.permission.HDMI_CEC" />
         <permission name="android.permission.INSTALL_PACKAGES" />
         <permission name="android.permission.INTERACT_ACROSS_USERS" />
         <permission name="android.permission.LOCAL_MAC_ADDRESS" />
@@ -142,6 +145,7 @@
         <permission name="android.permission.SET_TIME" />
         <permission name="android.permission.SET_TIME_ZONE" />
         <permission name="android.permission.SET_WALLPAPER_COMPONENT" />
+        <permission name="android.permission.TETHER_PRIVILEGED" />
         <permission name="android.permission.WRITE_DREAM_STATE" />
         <permission name="android.permission.WRITE_SECURE_SETTINGS" />
         <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
