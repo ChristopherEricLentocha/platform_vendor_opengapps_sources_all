@@ -479,6 +479,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.gms">
+        <permission name="android.permission.ACCESS_CONTEXT_HUB" />
         <permission name="android.permission.ACCESS_NETWORK_CONDITIONS" />
         <permission name="android.permission.ACTIVITY_EMBEDDING" />
         <permission name="android.permission.ALLOCATE_AGGRESSIVE" />
