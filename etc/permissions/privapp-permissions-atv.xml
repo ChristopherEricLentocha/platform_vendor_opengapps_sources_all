@@ -179,7 +179,9 @@
         <permission name="android.permission.READ_EXTERNAL_STORAGE" />
         <permission name="android.permission.READ_LOGS" />
         <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
+        <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
         <permission name="android.permission.TV_VIRTUAL_REMOTE_CONTROLLER" />
+        <permission name="android.permission.UPDATE_APP_OPS_STATS" />
         <permission name="android.permission.WRITE_DREAM_STATE" />
         <permission name="android.permission.WRITE_EXTERNAL_STORAGE" />
         <permission name="android.permission.WRITE_SECURE_SETTINGS" />
