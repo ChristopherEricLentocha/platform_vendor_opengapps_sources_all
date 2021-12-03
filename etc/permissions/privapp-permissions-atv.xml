@@ -51,6 +51,7 @@
         <permission name="android.permission.BIND_TV_REMOTE_SERVICE" />
         <permission name="android.permission.CAPTURE_AUDIO_HOTWORD" />
         <permission name="android.permission.CAPTURE_AUDIO_OUTPUT" />
+        <permission name="android.permission.CONTROL_DEVICE_LIGHTS" />
         <permission name="android.permission.GET_ACCOUNTS_PRIVILEGED" />
         <permission name="android.permission.GLOBAL_SEARCH" />
         <permission name="android.permission.HDMI_CEC" />
