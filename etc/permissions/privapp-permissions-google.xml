@@ -310,8 +310,10 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.PACKAGE_USAGE_STATS" />
         <permission name="android.permission.READ_DREAM_STATE" />
         <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+        <permission name="android.permission.REAL_GET_TASKS" />
         <permission name="android.permission.SET_WALLPAPER_COMPONENT" />
         <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
+        <permission name="android.permission.START_TASKS_FROM_RECENTS" />
         <permission name="android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME" />
         <permission name="android.permission.SUSPEND_APPS" />
         <permission name="android.permission.WRITE_DREAM_STATE" />
@@ -357,6 +359,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
 
     <privapp-permissions package="com.google.android.backuptransport">
         <permission name="android.permission.BACKUP" />
+        <permission name="android.permission.MODIFY_NETWORK_ACCOUNTING" />
         <permission name="android.permission.UPDATE_DEVICE_STATS" />
     </privapp-permissions>
 
@@ -487,6 +490,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.SET_MEDIA_KEY_LISTENER" />
         <permission name="android.permission.SET_VOLUME_KEY_LONG_PRESS_LISTENER" />
         <permission name="android.permission.SHOW_KEYGUARD_MESSAGE" />
+        <permission name="android.permission.SOUND_TRIGGER_RUN_IN_BATTERY_SAVER" />
         <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
         <permission name="android.permission.STATUS_BAR" />
         <permission name="android.permission.STOP_APP_SWITCHES" />
@@ -551,6 +555,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.PROVIDE_TRUST_AGENT" />
         <permission name="android.permission.READ_DREAM_STATE" />
         <permission name="android.permission.READ_LOGS" />
+        <permission name="android.permission.READ_NEARBY_STREAMING_POLICY" />
         <permission name="android.permission.READ_NETWORK_USAGE_HISTORY" />
         <permission name="android.permission.READ_OEM_UNLOCK_STATE" />
         <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
