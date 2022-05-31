@@ -167,10 +167,15 @@ It allows additional grants on top of privapp-permissions-platform.xml
 
     <privapp-permissions package="com.google.android.apps.nexuslauncher">
         <permission name="android.permission.BIND_APPWIDGET" />
+        <permission name="android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS" />
         <permission name="android.permission.CONTROL_REMOTE_APP_TRANSITION_ANIMATIONS" />
         <permission name="android.permission.MANAGE_ACTIVITY_STACKS" />
         <permission name="android.permission.PACKAGE_USAGE_STATS" />
+        <permission name="android.permission.REGISTER_STATS_PULL_ATOM" />
+        <permission name="android.permission.START_TASKS_FROM_RECENTS" />
         <permission name="android.permission.STATUS_BAR" />
+        <permission name="android.permission.STOP_APP_SWITCHES" />
+        <!-- <permission name="com.google.pixel.exo.PUSH_STREAMING_CONTENT" /> -->
         <permission name="android.permission.WRITE_SECURE_SETTINGS" />
     </privapp-permissions>
 
@@ -277,6 +282,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
 
     <privapp-permissions package="com.google.android.apps.turbo">
         <permission name="android.permission.ACCESS_AMBIENT_LIGHT_STATS" />
+        <permission name="android.permission.BATTERY_PREDICTION" />
         <permission name="android.permission.BATTERY_STATS" />
         <permission name="android.permission.BRIGHTNESS_SLIDER_USAGE" />
         <permission name="android.permission.CHANGE_APP_IDLE_STATE" />
@@ -293,6 +299,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
     <privapp-permissions package="com.google.android.apps.wallpaper">
         <permission name="android.permission.BIND_WALLPAPER" />
         <permission name="android.permission.CHANGE_OVERLAY_PACKAGES" />
+        <permission name="android.permission.MODIFY_DAY_NIGHT_MODE" />
         <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
         <permission name="android.permission.SET_WALLPAPER_COMPONENT" />
         <permission name="android.permission.WRITE_SECURE_SETTINGS" />
@@ -303,7 +310,9 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS" />
         <permission name="android.permission.CONTROL_DISPLAY_SATURATION" />
         <permission name="android.permission.INTERACT_ACROSS_PROFILES" />
+        <!-- <permission name="android.permission.LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK" /> -->
         <permission name="android.permission.LOCATION_HARDWARE" />
+        <permission name="android.permission.MODIFY_DAY_NIGHT_MODE"/>
         <permission name="android.permission.MODIFY_PHONE_STATE" />
         <permission name="android.permission.MODIFY_QUIET_MODE" />
         <permission name="android.permission.OBSERVE_APP_USAGE" />
@@ -312,6 +321,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
         <permission name="android.permission.REAL_GET_TASKS" />
         <permission name="android.permission.SET_WALLPAPER_COMPONENT" />
+        <!-- <permission name="android.permission.SET_WALLPAPER_DIM_AMOUNT" /> -->
         <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
         <permission name="android.permission.START_TASKS_FROM_RECENTS" />
         <permission name="android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME" />
@@ -344,6 +354,8 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.EXEMPT_FROM_AUDIO_RECORD_RESTRICTIONS" />
         <permission name="android.permission.LOCATION_HARDWARE" />
         <permission name="android.permission.MANAGE_SOUND_TRIGGER" />
+        <!-- <permission name="android.permission.MANAGE_MUSIC_RECOGNITION" /> -->
+        <!-- <permission name="android.permission.MANAGE_UI_TRANSLATION" /> -->
         <permission name="android.permission.MODIFY_AUDIO_ROUTING" />
         <permission name="android.permission.MODIFY_PHONE_STATE" />
         <permission name="android.permission.MONITOR_DEFAULT_SMS_PACKAGE" />
@@ -353,6 +365,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.REQUEST_NOTIFICATION_ASSISTANT_SERVICE" />
         <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
         <permission name="android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME" />
+        <permission name="android.permission.SYSTEM_CAMERA" />
         <permission name="android.permission.UPDATE_DEVICE_STATS" />
         <permission name="android.permission.WRITE_SECURE_SETTINGS" />
     </privapp-permissions>
@@ -700,6 +713,8 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.MANAGE_USERS" />
         <permission name="android.permission.STATUS_BAR" />
         <permission name="android.permission.WRITE_SECURE_SETTINGS" />
+        <!-- <permission name="android.permission.SHUTDOWN" /> -->
+        <!-- <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" /> -->
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.projection.gearhead">
@@ -732,6 +747,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.REMOTE_DISPLAY_PROVIDER" />
         <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
         <permission name="android.permission.START_TASKS_FROM_RECENTS" />
+        <permission name="android.permission.TOGGLE_AUTOMOTIVE_PROJECTION"/>
         <permission name="android.permission.UPDATE_DEVICE_STATS" />
         <permission name="android.permission.UPDATE_APP_OPS_STATS" />
         <permission name="android.permission.USER_ACTIVITY" />
@@ -758,6 +774,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.CHANGE_CONFIGURATION" />
         <permission name="android.permission.CONNECTIVITY_INTERNAL" />
         <permission name="android.permission.DISPATCH_PROVISIONING_MESSAGE" />
+        <permission name="android.permission.INTERACT_ACROSS_USERS" />
         <permission name="android.permission.INVOKE_CARRIER_SETUP" />
         <permission name="android.permission.LOCAL_MAC_ADDRESS" />
         <permission name="android.permission.MANAGE_DEVICE_ADMINS" />
